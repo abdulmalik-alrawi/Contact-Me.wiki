@@ -1,1 +1,1 @@
-## Google reCAPTCHA
+[Google reCAPTCHA](https://www.google.com/recaptcha/admin#list)
